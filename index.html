@@ -3,24 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
     <title>Be My Valentine?</title>
     <style>
       body {
         display: flex;
-        justify-content: center;
+        justify-content: start;
         align-items: center;
         height: 100vh;
-        background: url("background1.jpg") no-repeat center center/cover;
+        background: url("new_heart.jpg") no-repeat center center/cover;
         text-align: center;
         color: white;
-        font-family: Georgia, "Times New Roman", Times, serif, sans-serif;
+        font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
       }
       .container {
         padding: 20px;
         height: 600px;
         width: 800px;
         border-radius: 10px;
-        background-image: url("./envolope.jpg");
+        /* background-image: url("./envolope.jpg"); */
         background-size: cover; /* Ensures the image covers the entire screen */
         background-repeat: no-repeat; /* Prevents the image from repeating */
         background-position: center; /* Centers the image */
@@ -38,7 +43,7 @@
         border-radius: 5px;
       }
       .yes {
-        background: #e4a6b2;
+        background: #b83f57;
         color: white;
       }
       .no {
@@ -47,15 +52,16 @@
       }
 
       .text {
-        color: #c9435e;
+        color: #9a0d29;
+        font-size: 50px;
       }
     </style>
   </head>
   <body>
     <div class="container">
-      <h1 class="text">Will you be my Valentine? 💖</h1>
-      <button class="yes" onclick="window.location.href='card.html'">
-        Yes
+      <h1 class="text">Happy Valentine's Day Booba! ❤️</h1>
+      <button class="yes" onclick="window.location.href='envelope_card.html'">
+        Next
       </button>
       <!-- <button class="no" onclick="alert('Awww! Maybe next time 😢')">No</button> -->
     </div>
